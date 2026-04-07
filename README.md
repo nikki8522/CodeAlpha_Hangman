@@ -25,3 +25,5 @@ python hangman.py
 
 📷 Output
 
+![Output](Output_image.png)
+
